@@ -1,0 +1,6 @@
+cd shopke-backend
+git init
+git add .
+git commit -m "Initial backend"
+git remote add origin https://github.com/yourname/shopke-backend.git
+git push -u origin main
